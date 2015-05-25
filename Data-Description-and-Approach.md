@@ -40,8 +40,13 @@ First, create a block diagram for the steps of your approach to clearly provide 
    * The parameters for the classifier will be stored in hdfs for later access. 
 
 7. Create Kafka Twitter Producer
-   * This will producer will be used to connect to the twitter stream. It will generate a message whenever a new tweet arrives. This message will contain the tweet. The message that is generated can 
+   * This will producer will be used to connect to the twitter stream. It will generate a message whenever a new tweet arrives. This message will contain the tweet. The message that is generated can be consumed by multiple consumers. 
 
+8. Consume and classify tweet. 
+   * A spark app will be written that consumes, transforms , generate features and classify the incoming tweet message received from the module in 7. This app will reuse the classifier created in [6]. The tweet will classified as a symptom or non-symptom.  
+
+9. Send Classification to Dashboard.
+   * The spark app from [8] will send the classification to a dashboard application. This dashboard will be composed of a map of Toronto and other charts. The function of the dashboard will be to visualize the classifications and other metrics in near real time.
  
  
     
