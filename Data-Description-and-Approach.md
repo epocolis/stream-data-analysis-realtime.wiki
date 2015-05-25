@@ -9,6 +9,32 @@ First provide the context of the problem and then state the problem (your main r
 ## Dataset
 Give the description of the dataset that you are using along with the individual attributes you will or will not use in your analysis. Also mention the source of the dataset (where did you get it from). In case the data is curated and created by you please explain the details. Descriptive statistics of the attributes and datasets can also be provided here.
 
+## The schema for a tweet
+
+root
+ |-- _corrupt_record: string (nullable = true)
+ |-- contributors: string (nullable = true)
+ |-- coordinates: struct (nullable = true)
+ |    |-- coordinates: array (nullable = true)
+ |    |    |-- element: double (containsNull = true)
+ |    |-- type: string (nullable = true)
+ |-- created_at: string (nullable = true)
+ |-- entities: struct (nullable = true)
+ |    |-- hashtags: array (nullable = true)
+ |    |    |-- element: struct (containsNull = true)
+ |    |    |    |-- indices: array (nullable = true)
+ |    |    |    |    |-- element: long (containsNull = true)
+ |    |    |    |-- text: string (nullable = true)
+ |    |-- media: array (nullable = true)
+ |    |    |-- element: struct (containsNull = true)
+ |    |    |    |-- display_url: string (nullable = true)
+ |    |    |    |-- expanded_url: string (nullable = true)
+ |    |    |    |-- id: long (nullable = true)
+ |    |    |    |-- id_str: string (nullable = true)
+ |    |    |    |-- indices: array (nullable = true)
+
+
+
 ## Approach
 First, create a block diagram for the steps of your approach to clearly provide an overview. For example, if you first scrapped twitter, second applied NLP techniques to extract keywords, third labelled the tweets as positive and negative using a set of keywords, and fourth build a classifier, then you should create a box for each of the steps with arrows connecting one step to the next one. A sample block diagram is shown below.
 
