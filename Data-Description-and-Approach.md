@@ -19,9 +19,17 @@ First, create a block diagram for the steps of your approach to clearly provide 
    * In this phase a python application will be developed to stream and store about 4 Gigabyte of geo bounded tweets. Only tweets that originate within Toronto will be collected. 
    * The collected tweets will be store in there raw form in and hadoop cluster. 
 
-2. Apache spark will then be used to perform exploratory data analysis on the collected tweets. The objective of this exercise will be to understand the structure and characteristics of the data. 
+2. Exploratory Data Analysis
+   * Apache spark will then be used to perform exploratory data analysis on the collected tweets. The objective of this exercise will be to understand the structure and characteristics of the data. 
 
-
+3. Clean and Transform the data
+   * A reusable spark app will be written, to clean and transform the data.The following transformation will be done: 
+     * Tokenization.
+     * Stemming 
+     * Hashing 
+ 
+ 
+    
    
      
    
