@@ -39,6 +39,8 @@ First, create a block diagram for the steps of your approach to clearly provide 
    * The classifier will automatically label tweets as symptom or no symptom. 
    * The parameters for the classifier will be stored in hdfs for later access. 
 
+7. Create Kafka Twitter Producer
+   * This will producer will be used to connect to the twitter stream. It will generate a message whenever a new tweet arrives. This message will contain the tweet. The message that is generated can 
 
  
  
