@@ -9,7 +9,26 @@ First provide the context of the problem and then state the problem (your main r
 ## Dataset
 Give the description of the dataset that you are using along with the individual attributes you will or will not use in your analysis. Also mention the source of the dataset (where did you get it from). In case the data is curated and created by you please explain the details. Descriptive statistics of the attributes and datasets can also be provided here.
 
+
+
+
 ## The schema for a tweet
+
+The schema/structure of the tweet data collected was generated and printed using the following snippet of code: 
+
+```
+from pyspark.sql import SQLContext
+sqlContext = SQLContext(sc)
+# Create the DataFrame                                                                                                    
+df = sqlContext.jsonFile("twitter_stream.20150519-084907.json")
+# Show the content of the DataFrame                                                                                       
+df.show()
+# Print the schema in a tree format                                                                                       
+df.printSchema()
+
+
+```
+
 ```
 root
  |-- _corrupt_record: string (nullable = true)
