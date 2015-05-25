@@ -16,5 +16,12 @@ First, create a block diagram for the steps of your approach to clearly provide 
 ![Approach](https://docs.google.com/drawings/d/1kuRUHdPp4Ac_jtW6dYYsvVFJ2deYVPFQiXF1xMH-R4g/pub?w=1440&h=769)
 
 1. Collect tweets 
-   In this phase a python application will be developed to stream and store about 4 Gigabyte of geo bounded tweets. The  
+   * In this phase a python application will be developed to stream and store about 4 Gigabyte of geo bounded tweets. Only tweets that originate within Toronto will be collected. 
+   * The collected tweets will be store in there raw form in and hadoop cluster. 
+
+2. Apache spark will then be used to perform exploratory data analysis on the collected tweets. The objective of this exercise will be to understand the structure and characteristics of the data. 
+
+
+   
+     
    
