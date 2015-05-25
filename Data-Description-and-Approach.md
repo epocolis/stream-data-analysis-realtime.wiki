@@ -15,6 +15,8 @@ First, create a block diagram for the steps of your approach to clearly provide 
 
 ![Approach](https://docs.google.com/drawings/d/1kuRUHdPp4Ac_jtW6dYYsvVFJ2deYVPFQiXF1xMH-R4g/pub?w=1440&h=769)
 
+## Training of Classifier
+
 1. Collect tweets 
    * In this phase a python application will be developed to stream and store about 4 Gigabyte of geo bounded tweets. Only tweets that originate within Toronto will be collected. 
    * The collected tweets will be store in there raw form in and hadoop cluster. 
@@ -27,6 +29,17 @@ First, create a block diagram for the steps of your approach to clearly provide 
      * Tokenization.
      * Stemming 
      * Hashing 
+ 
+4. Store Transformed data in HDFS. 
+5. Features creation. 
+   * A spark app will be written, that retrieves the data from HDFS and use it to generate features to be  used by the classifier. 
+
+6. Train a text classifier
+   * The features created in 5 along with data symptom data scraped from wikipedia, will be used as training input to generate a text classification model for the twitter data. 
+   * The classifier will automatically label tweets as symptom or no symptom. 
+   * The parameters for the classifier will be stored in hdfs for later access. 
+
+
  
  
     
