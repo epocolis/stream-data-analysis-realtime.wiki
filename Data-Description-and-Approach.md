@@ -15,4 +15,6 @@ First, create a block diagram for the steps of your approach to clearly provide 
 
 ![Approach](https://docs.google.com/drawings/d/1kuRUHdPp4Ac_jtW6dYYsvVFJ2deYVPFQiXF1xMH-R4g/pub?w=1440&h=769)
 
-1. Tw 
+1. Collect tweets 
+   In this phase a python application will be developed to stream and store about 4 Gigabyte of geo bounded tweets. The  
+   
