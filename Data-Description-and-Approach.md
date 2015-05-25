@@ -10,7 +10,7 @@ First provide the context of the problem and then state the problem (your main r
 Give the description of the dataset that you are using along with the individual attributes you will or will not use in your analysis. Also mention the source of the dataset (where did you get it from). In case the data is curated and created by you please explain the details. Descriptive statistics of the attributes and datasets can also be provided here.
 
 ## The schema for a tweet
-
+```
 root
  |-- _corrupt_record: string (nullable = true)
  |-- contributors: string (nullable = true)
@@ -32,7 +32,7 @@ root
  |    |    |    |-- id: long (nullable = true)
  |    |    |    |-- id_str: string (nullable = true)
  |    |    |    |-- indices: array (nullable = true)
-
+```
 
 
 ## Approach
