@@ -16,7 +16,7 @@ Give the description of the dataset that you are using along with the individual
 
 The schema/structure of the tweet data collected was generated and printed using the following snippet of code: 
 
-```
+```python
 from pyspark.sql import SQLContext
 sqlContext = SQLContext(sc)
 # Create the DataFrame                                                                                                    
