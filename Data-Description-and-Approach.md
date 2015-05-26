@@ -7,6 +7,11 @@ Analyze twitter data for sentiment analysis; e.g., classify tweets to medical an
 First provide the context of the problem and then state the problem (your main research question). Second, write briefly that what are you proposing to solve this problem (don’t write details of the solution here). (You can use part of your abstract here)
 
 ## Dataset
+This project will utilized the tweets produced by users of twitter that originates/originated in the city of Toronto. Tweets are currently being collected. At the time of writing this article around 1.2 of tweets have been collected and stored. 
+
+The code use to collect the tweet can is available here: 
+ 
+
 Give the description of the dataset that you are using along with the individual attributes you will or will not use in your analysis. Also mention the source of the dataset (where did you get it from). In case the data is curated and created by you please explain the details. Descriptive statistics of the attributes and datasets can also be provided here.
 
 
