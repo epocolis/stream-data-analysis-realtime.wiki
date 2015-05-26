@@ -6,7 +6,7 @@ In the field of public health and safety it is critical for health authorities t
 
 Approximately 500 million tweets are sent everyday, according to twitter usage statistics ([Twitter usage stats](http://www.internetlivestats.com/twitter-statistics/)). People share their thoughts and experience about everything in their tweets. These thoughts also involves information about their health. It is this willingness to share information of this nature publicly that makes twitter data a valuable source of real time data for the detection and monitoring of illness.
 
-This project involves the development data product that will attempt to detect the outbreak of illness. The tool will monitor the tweets being sent by residents of Toronto, classify and visualize the symptom of illness related tweets. The project will utilized state of the art big data tools and proven text analytics algorithms. 
+This project involves the development a big data product that will attempt to detect the outbreak/occurrence of illness. The tool will monitor the tweets being sent by residents of Toronto, classify and visualize the symptom of illness related tweets. The project will utilize state of the art big data tools and proven text analytics algorithms. 
 
 ## Dataset
 This project will utilized the tweets produced by users of twitter that originates/originated in the city of Toronto. Tweets are currently being collected. At the time of writing this article around 1.2G of tweets have been collected and stored. 
