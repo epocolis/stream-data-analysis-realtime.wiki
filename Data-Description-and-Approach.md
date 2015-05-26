@@ -6,10 +6,10 @@ In the field of public health and safety it is critical for health authorities t
 
 Approximately 500 million tweets are sent everyday, according to twitter usage statistics ([Twitter usage stats](http://www.internetlivestats.com/twitter-statistics/)). People share their thoughts and experience about everything in their tweets. These thoughts also involves information about their health. It is this willingness to share information of this nature publicly that makes twitter data a valuable source of real time data for the detection and monitoring of illness.
 
-This project involves the development a big data product that will attempt to detect the outbreak/occurrence of illness. The tool will monitor the tweets being sent by residents of Toronto, classify and visualize the symptom of illness related tweets. The project will utilize state of the art big data tools and proven text analytics algorithms. 
+This project involves the development a big data product that will attempt to detect the outbreak/occurrence of illness. The tool will monitor the tweets being sent by residents of Toronto, classify and visualize the symptoms of illness related tweets. The project will utilize state of the art big data tools and proven text analytics algorithms. 
 
 ## Dataset
-This project will utilized the tweets produced by users of twitter that originates/originated in the city of Toronto. Tweets are currently being collected. At the time of writing this article around 1.2G of tweets have been collected and stored. 
+This project will utilize the tweets produced by users of twitter that originates/originated in the city of Toronto. Tweets are currently being collected. At the time of writing this article around 1.2G of tweets have been collected and stored. 
 
 The code use to collect the tweets data is available here: 
 [TwitterCollector.py](https://github.com/LeotisBuchanan/stream-data-analysis-realtime/blob/master/code/PythonTwitterCollector/twitterCollector.py)
@@ -210,10 +210,10 @@ root
 
 
 ## Approach
-First, create a block diagram for the steps of your approach to clearly provide an overview. For example, if you first scrapped twitter, second applied NLP techniques to extract keywords, third labelled the tweets as positive and negative using a set of keywords, and fourth build a classifier, then you should create a box for each of the steps with arrows connecting one step to the next one. A sample block diagram is shown below.
 
+The following block diagram illustrates the steps to be taken throughout this project.
 
-![Approach](https://docs.google.com/drawings/d/1kuRUHdPp4Ac_jtW6dYYsvVFJ2deYVPFQiXF1xMH-R4g/pub?w=1440&h=769)
+![Approach](https://drive.google.com/file/d/0B_tQtAn2aJLXZWNSakc5eXAtWDA/view?usp=sharing)
 
 ## Training of Classifier
 
@@ -232,9 +232,9 @@ First, create a block diagram for the steps of your approach to clearly provide 
  
 4. Store Transformed data in HDFS. 
 5. Features creation. 
-   * A spark app will be written, that retrieves the data from HDFS and use it to generate features to be  used by the classifier. 
+   * A spark app will be written, that retrieves the data from HDFS and used to generate features to be  used by the classifier. 
 
-6. Train a text classifier
+6. Train a NLP text classifier
    * The features created in 5 along with data symptom data scraped from wikipedia, will be used as training input to generate a text classification model for the twitter data. 
    * The classifier will automatically label tweets as symptom or no symptom. 
    * The parameters for the classifier will be stored in hdfs for later access. 
