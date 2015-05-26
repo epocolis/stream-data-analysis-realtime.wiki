@@ -232,15 +232,15 @@ The following block diagram illustrates the steps to be taken throughout this pr
  
 4. Store Transformed data in HDFS. 
 5. Features creation. 
-   * A spark app will be written, that retrieves the data from HDFS and used to generate features to be  used by the classifier. 
+   * A spark app will be written, that retrieves the data from HDFS and use to generate features to be  used by the classifier. 
 
 6. Train a NLP text classifier
-   * The features created in 5 along with data symptom data scraped from wikipedia, will be used as training input to generate a text classification model for the twitter data. 
+   * The features created in 5 along with symptom data scraped from wikipedia, will be used as training input to generate a text classification model for the twitter data. 
    * The classifier will automatically label tweets as symptom or no symptom. 
    * The parameters for the classifier will be stored in hdfs for later access. 
 
 7. Create Kafka Twitter Producer
-   * This will producer will be used to connect to the twitter stream. It will generate a message whenever a new tweet arrives. This message will contain the tweet. The message that is generated can be consumed by multiple consumers. 
+   * This producer will be used to connect to the twitter stream. It will generate a message whenever a new tweet arrives. This message will contain the tweet. The message that is generated can be consumed by multiple consumers. 
 
 8. Consume and classify tweet. 
    * A spark app will be written that consumes, transforms , generate features and classify the incoming tweet message received from the module in 7. This app will reuse the classifier created in [6]. The tweet will classified as a symptom or non-symptom.  
