@@ -1,11 +1,12 @@
-# Real Time detection of Symptoms of illness in Toronto using tweets
+# Real Time detection of Symptoms of illness in Toronto using twitter data
 ***
 
 ## Introduction
+In the field of public health and safety it is critical for health authorities to be able to quickly detected outbreaks of illnesses or diseases. In addition to traditional methods, social media nows provides an additional channel to detect the outbreak of diseases or illnesses. 
 
+Approximately 500 million tweets are sent everyday, according to twitter usage statistics ([Twitter usage stats](http://www.internetlivestats.com/twitter-statistics/)). People share their thoughts and experience about everything in their tweets. These thoughts also involves information about their health. It is this willingness to share information of this nature publicly that makes twitter data a valuable source of real time data for the detection and monitoring of illness.
 
-Analyze twitter data for sentiment analysis; e.g., classify tweets to medical and non-medical tweets and then identify health issues in different regions. 
-First provide the context of the problem and then state the problem (your main research question). Second, write briefly that what are you proposing to solve this problem (don’t write details of the solution here). (You can use part of your abstract here)
+This project involves the development data product that will attempt to detect the outbreak of illness. The tool will monitor the tweets being sent by residents of Toronto, classify and visualize the symptom of illness related tweets. The project will utilized state of the art big data tools and proven text analytics algorithms. 
 
 ## Dataset
 This project will utilized the tweets produced by users of twitter that originates/originated in the city of Toronto. Tweets are currently being collected. At the time of writing this article around 1.2G of tweets have been collected and stored. 
@@ -13,7 +14,7 @@ This project will utilized the tweets produced by users of twitter that originat
 The code use to collect the tweets data is available here: 
 [TwitterCollector.py](https://github.com/LeotisBuchanan/stream-data-analysis-realtime/blob/master/code/PythonTwitterCollector/twitterCollector.py)
 
-The structure of the data is given below. 
+The twitter data is provided in json format. The schema/structure of this data is shown below.  
 
 ## The schema for a tweet
 
