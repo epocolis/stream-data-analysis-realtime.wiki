@@ -213,7 +213,7 @@ root
 
 The following block diagram illustrates the steps to be taken throughout this project.
 
-![Approach](https://drive.google.com/file/d/0B_tQtAn2aJLXZWNSakc5eXAtWDA/view?usp=sharing)
+![Approach](https://raw.githubusercontent.com/LeotisBuchanan/stream-data-analysis-realtime/master/docs/steps.png)
 
 ## Training of Classifier
 
