@@ -216,14 +216,14 @@ root
 
 Summary of approach:
 
-The tweets were collected and then manually labelled[1:illness symptom, 0:non illness symptom]. The text of tweets were then used to generate feature vectors for each tweet. The feature vectors along with the labels of each tweet was then used to train naive bayes classifier model. This model was then used to classify tweets streamed in real-time. Below the details of the approach is presented.
+The tweets were collected and then manually labeled[1:illness symptom, 0:non illness symptom]. The text of tweets were then used to generate feature vectors for each tweet. The feature vectors along with the labels of each tweet was then used to train naive bayes classifier model. This model was then used to classify tweets streamed in real-time. Below the details of the approach is presented.
 
 The following block diagram illustrates the steps to be taken throughout this project.
 
 ![Approach](https://raw.githubusercontent.com/LeotisBuchanan/stream-data-analysis-realtime/master/final-report/process.png)
 
 
-1. ** Tweet collection **
+1. Tweet collection
    1. A python application was written to stream and store tweets originating from within Toronto, Canada. The collected tweets were stored on the local file system for later analysis. Approximately 2.8 Million tweets were collected during the period May 19, 2015 to June 4, 2015.
 
     The following python application was used to performed the collection, [TwitterDataCollector.py](https://github.com/LeotisBuchanan/stream-data-analysis-realtime/blob/master/code/data_collection/twitterCollector.py)
@@ -231,11 +231,11 @@ The following block diagram illustrates the steps to be taken throughout this pr
     To ensure continous collection [supervisord](http://supervisord.org/)
     was used to ensure that in the event that the application was terminated, it would be automatically restarted.
 
-2. ** Tweet Cleaning and transformation **
+2. Tweet Cleaning and transformation
 
    The following steps were taken to clean and transform the data. The objective of this phase was to transform the data into a form that could be used to trained the classifier.
 
-    1. **Filtering:** [543 terms]
+    1. Filtering: [543 terms]
        (https://github.com/LeotisBuchanan/stream-data-analysis-realtime/blob/master/code/data/freebase-symptoms-just-terms.data) used to describe symptoms of illness were obtained from  [freebase](https://www.freebase.com/medicine/symptom?instances=). These terms were used to filter all non illness symptom tweets. The filtering of the tweets were performed using the following pyspark application:
 
       [FilterAndConvertToCSV.py](https://github.com/LeotisBuchanan/stream-data-analysis-realtime/blob/master/code/filterandConvertToCSV.py).
